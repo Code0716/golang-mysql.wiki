@@ -9,4 +9,4 @@ CMD
 
 migratetion
 
-調整中
+`docker exec -it golang_app go run migrate.go`
