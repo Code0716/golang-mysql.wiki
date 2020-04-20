@@ -4,7 +4,7 @@ CMD
 
 `docker-compose up -d --build`
 
-`http://localhost:8080/`にアクセス.
+`docker logs -f golang_react`でたちあがったら、`http://localhost:8080/`にアクセス.
 
 
 migratetion
