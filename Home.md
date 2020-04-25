@@ -10,3 +10,8 @@ CMD
 migratetion
 
 `docker exec -it golang_app go run migrate.go`
+
+初期データ投入
+
+`docker exec -it golang_db bash`
+`mysql -udbuser -pdbpassword world < docker-entrypoint-initdb.d/world.sql`
