@@ -9,4 +9,4 @@ CMD
 
 migratetion
 
-~~`docker exec -it golang_app go run migrate.go`~~
+`docker exec -it golang_app go run migrate.go`
