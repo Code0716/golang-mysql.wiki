@@ -19,3 +19,5 @@ Welcome to the golang-mysql wiki!
 `docker exec -it golang_db bash`
 
 `mysql -udbuser -pdbpassword world < docker-entrypoint-initdb.d/world.sql`
+
+投入出来たらmigratetion
