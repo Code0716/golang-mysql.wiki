@@ -10,7 +10,7 @@ Welcome to the golang-mysql wiki!
 
 * migratetion
 
-`docker exec -it golang_app go run migrate.go`
+テスト用画面のmigrateボタンを押下する。
 
 
 
