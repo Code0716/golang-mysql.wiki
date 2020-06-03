@@ -1,6 +1,6 @@
 Welcome to the golang-mysql wiki!
 
-* CMD
+## CMD
 
 `docker-compose up -d --build`
 
@@ -8,13 +8,12 @@ Welcome to the golang-mysql wiki!
 
 
 
-* migratetion
+## migratetion
 
 テスト用画面のmigrateボタンを押下する。
 
 
-
-* 初期データ投入
+## 初期データ投入
 
 `docker exec -it golang_db bash`
 
